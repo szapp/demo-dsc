@@ -21,7 +21,7 @@ dependencies = [
     "pip>=26.3",
     "psycopg2-binary>=2.9.11",
     "pyarrow>=26.0.1",
-    "pydantic>=2.14.3",
+    "pydantic>=2.14.4",
     "python-dotenv>=1.2.1",
     "scikit-learn>=1.8.0",
     "sqlalchemy>=2.1.9",
@@ -44,18 +44,18 @@ dev = [
     "pytest-timeout>=2.4.0",
     "pytest>=9.2.0",
     "rich>=14.3.3",
-    "ruff>=0.17.5",
+    "ruff>=0.17.6",
     "sqlfluff>=4.5.0",
     "tach>=0.33.3",
-    "ty>=0.0.105",
+    "ty>=0.0.109",
 ]
 notebook = [
     "ipytest>=0.14.2",
-    "ipython>=9.18.1",
+    "ipython>=9.19.1",
     "ipywidgets>=8.1.8",
     "jupyter>=1.1.1",
     "matplotlib>=3.10.8",
-    "plotly>=6.5.2",
+    "plotly>=7.2.0",
     "seaborn>=0.13.2",
 ]
 
@@ -75,7 +75,7 @@ override-dependencies = [
 exclude-newer = "3 days"
 
 [build-system]
-requires = ["uv_build>=0.13.9,<0.14"]
+requires = ["uv_build>=0.13.10,<0.14"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
