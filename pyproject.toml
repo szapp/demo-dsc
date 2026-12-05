@@ -8,15 +8,15 @@ dependencies = [
     "hydra-colorlog>=1.2.0",
     "hydra-core>=1.4.0rc3",
     "hydra-optuna-sweeper>=1.2.0",
-    "hydra-structlog>=1.0.4",
+    "hydra-structlog>=1.1.0",
     "hydra-zen>=0.17.2",
     "joblib-typed-cache>=0.1.0",
     "joblib>=1.5.3",
     "mlflow>=3.18.0",
     "numpy>=2.5.5",
-    "omegaconf>=2.4.0",
+    "omegaconf>=2.4.1rc3",
     "optuna>=5.1.0",
-    "pandas>=3.1.1",
+    "pandas>=3.1.2",
     "pandera[pandas]>=0.36.0",
     "pip>=26.3",
     "psycopg2-binary>=2.9.11",
@@ -35,7 +35,7 @@ dev = [
     "inline-snapshot-pandas>=0.2.1",
     "inline-snapshot>=0.36.2",
     "interrogate>=1.7.0",
-    "prek>=0.5.11",
+    "prek>=0.6.0",
     "pytest-cov>=7.0.0",
     "pytest-mock>=3.17.0",
     "pytest-profiling>=1.8.1",
@@ -47,7 +47,7 @@ dev = [
     "ruff>=0.17.6",
     "sqlfluff>=4.5.0",
     "tach>=0.33.3",
-    "ty>=0.0.109",
+    "ty>=1.0.0",
 ]
 notebook = [
     "ipytest>=0.14.2",
@@ -75,7 +75,7 @@ override-dependencies = [
 exclude-newer = "3 days"
 
 [build-system]
-requires = ["uv_build>=0.13.10,<0.14"]
+requires = ["uv_build>=0.13.12,<0.14"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
